@@ -1,0 +1,229 @@
+{
+  "name": "FinanceFlow Loan Decisioning Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cron",
+              "expression": "0 8 * * *"
+            }
+          ]
+        }
+      },
+      "id": "node-schedule-trigger",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [
+        100,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/vizzdd/FDE/main/Assignment%202%20FinanceFlow/financeflow_raw.csv",
+        "responseFormat": "text",
+        "options": {}
+      },
+      "id": "node-http-request",
+      "name": "Fetch Overnight Applications",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        300,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const csvText = $input.first().json.data;\nconst lines = csvText.split('\\n').filter(l => l.trim() !== '');\nconst headers = lines[0].split(',').map(h => h.trim());\n\nlet nullCreditScore = 0;\nlet nullDefaultFlag = 0;\nlet negativeRevenue = 0;\nlet approveCount = 0;\nlet reviewCount = 0;\nlet declineCount = 0;\nlet totalValueAtRisk = 0;\nconst rows = [];\nconst declineAndReviewRows = [];\n\nfor (let i = 1; i < lines.length; i++) {\n  const currentLine = lines[i].split(',').map(c => c.trim());\n  if (currentLine.length < headers.length) continue;\n  const row = {};\n  for (let j = 0; j < headers.length; j++) {\n    row[headers[j]] = currentLine[j];\n  }\n  rows.push(row);\n  \n  if (!row.credit_score || row.credit_score === '') nullCreditScore++;\n  if (!row.default_flag || row.default_flag === '') nullDefaultFlag++;\n  \n  const revenue = parseFloat(row.annual_revenue_usd);\n  if (isNaN(revenue) || revenue < 0) negativeRevenue++;\n  \n  const prob = parseFloat(row.default_probability || '0.1');\n  let decision = 'Approve';\n  if (prob >= 0.65) decision = 'Decline';\n  else if (prob >= 0.40) decision = 'Review';\n  \n  if (decision === 'Approve') approveCount++;\n  else if (decision === 'Review') {\n    reviewCount++;\n    totalValueAtRisk += parseFloat(row.loan_amount_usd || '0');\n    declineAndReviewRows.push(row);\n  } else if (decision === 'Decline') {\n    declineCount++;\n    totalValueAtRisk += parseFloat(row.loan_amount_usd || '0');\n    declineAndReviewRows.push(row);\n  }\n}\n\nconst isBlocked = (nullCreditScore > 0 || nullDefaultFlag > 0 || negativeRevenue > 0);\nconst status = isBlocked ? 'BLOCKED' : 'OK';\n\nreturn [{\n  json: {\n    status: status,\n    counts: {\n      null_credit_score: nullCreditScore,\n      null_default_flag: nullDefaultFlag,\n      negative_annual_revenue: negativeRevenue,\n      approve: approveCount,\n      review: reviewCount,\n      decline: declineCount\n    },\n    total_value_at_risk: totalValueAtRisk,\n    decline_and_review: declineAndReviewRows,\n    rows: rows\n  }\n}];"
+      },
+      "id": "node-data-contract-gate",
+      "name": "Data Contract Gate",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{$json.status}}",
+              "value2": "OK"
+            }
+          ]
+        }
+      },
+      "id": "node-if-ok",
+      "name": "If OK",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        700,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "appendRow",
+        "sheetId": "decisions-sheet-id",
+        "range": "Decisions!A:H",
+        "options": {}
+      },
+      "id": "node-google-sheets",
+      "name": "Google Sheets — Append Decisions",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4,
+      "position": [
+        900,
+        150
+      ]
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": "#credit-team",
+        "text": "=Daily Decisioning Digest:\n- Approved: {{$json.counts.approve}}\n- Review: {{$json.counts.review}}\n- Decline: {{$json.counts.decline}}\n- Total Value at Risk: ${{$json.total_value_at_risk.toLocaleString()}}"
+      },
+      "id": "node-slack-credit-team",
+      "name": "Slack — #credit-team",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        150
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "analyst@financeflow.com",
+        "subject": "=Decline brief for loan application",
+        "messageType": "text",
+        "text": "Please review the attached briefs."
+      },
+      "id": "node-gmail-decline",
+      "name": "Gmail — Decline Briefs",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2,
+      "position": [
+        1300,
+        150
+      ]
+    },
+    {
+      "parameters": {
+        "prompt": "=Write a 2-sentence plain English alert notifying data operations that the data contract check has failed today. Issues: missing credit scores: {{$json.counts.null_credit_score}}, missing default flags: {{$json.counts.null_default_flag}}, negative annual revenues: {{$json.counts.negative_annual_revenue}}."
+      },
+      "id": "node-claude-alert",
+      "name": "Claude — Write Alert",
+      "type": "n8n-nodes-base.anthropic",
+      "typeVersion": 1,
+      "position": [
+        900,
+        450
+      ]
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": "#data-ops",
+        "text": "={{$json.text}}"
+      },
+      "id": "node-slack-data-ops",
+      "name": "Slack — #data-ops",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        450
+      ]
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Fetch Overnight Applications",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Overnight Applications": {
+      "main": [
+        [
+          {
+            "node": "Data Contract Gate",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Data Contract Gate": {
+      "main": [
+        [
+          {
+            "node": "If OK",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If OK": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets — Append Decisions",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Slack — #credit-team",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Gmail — Decline Briefs",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Claude — Write Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude — Write Alert": {
+      "main": [
+        [
+          {
+            "node": "Slack — #data-ops",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {},
+  "versionId": "f5c80f0d-1a76-440d-bf3c-7de6efee6ec9",
+  "id": "1",
+  "meta": {
+    "instanceId": "local-instance"
+  }
+}

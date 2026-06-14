@@ -1,0 +1,10 @@
+numpy<2
+pandas
+ydata-profiling
+great-expectations
+scikit-learn
+matplotlib
+langchain
+langchain-anthropic
+python-dotenv
+ipykernel

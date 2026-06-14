@@ -1,0 +1,501 @@
+loan_id,sector,loan_amount_usd,credit_score,debt_to_income_ratio,default_probability,decision,underwriter_brief
+L00006,Hospitality,410197.01,580,0.527,0.765,Decline,"Risk Summary: This application is declined due to a high default risk probability of 76.5%, driven primarily by a personal credit score of 580.
+Key Signals:
+- The business owner personal credit score of 580 indicates a significant historical risk.
+- The monthly debt obligations consume 52.7% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00007,Healthcare,358269.44,591,0.532,0.91,Decline,"Risk Summary: This application is declined due to a high default risk probability of 91.0%, driven primarily by a personal credit score of 591.
+Key Signals:
+- The business owner personal credit score of 591 indicates a significant historical risk.
+- The monthly debt obligations consume 53.2% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00045,Hospitality,219065.37,615,0.251,0.89,Decline,"Risk Summary: This application is declined due to a high default risk probability of 89.0%, driven primarily by a personal credit score of 615.
+Key Signals:
+- The owner personal credit score of 615 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 25.1%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00049,Manufacturing,131449.96,548,0.52,0.915,Decline,"Risk Summary: This application is declined due to a high default risk probability of 91.5%, driven primarily by a personal credit score of 548.
+Key Signals:
+- The business owner personal credit score of 548 indicates a significant historical risk.
+- The monthly debt obligations consume 52.0% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00050,Technology,424158.24,682,0.543,0.91,Decline,"Risk Summary: This application is declined due to a high default risk probability of 91.0%, driven primarily by a personal credit score of 682.
+Key Signals:
+- The monthly debt obligations consume 54.3% of monthly income, restricting cash flow buffer.
+- The requested borrowing amount of $424,158.24 is substantial for a business in the Technology sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00051,Technology,79630.12,772,0.398,0.865,Decline,"Risk Summary: This application is declined due to a high default risk probability of 86.5%, driven primarily by a personal credit score of 772.
+Key Signals:
+- The debt-to-income ratio is 39.8%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $79,630.12 is substantial for a business in the Technology sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00052,Manufacturing,267959.77,623,0.544,0.93,Decline,"Risk Summary: This application is declined due to a high default risk probability of 93.0%, driven primarily by a personal credit score of 623.
+Key Signals:
+- The owner personal credit score of 623 is moderate and suggests some historical credit strain.
+- The monthly debt obligations consume 54.4% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00080,Manufacturing,472072.43,712,0.568,0.955,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.5%, driven primarily by a personal credit score of 712.
+Key Signals:
+- The monthly debt obligations consume 56.8% of monthly income, restricting cash flow buffer.
+- The business is in an early growth stage with only 1 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00081,Hospitality,413912.3,523,0.381,0.49,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 49.0%, driven by early-stage business volatility.
+Key Signals:
+- The business owner personal credit score of 523 indicates a significant historical risk.
+- The debt-to-income ratio is 38.1%, representing a moderate debt leverage profile.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00087,Hospitality,36301.71,556,0.36,0.925,Decline,"Risk Summary: This application is declined due to a high default risk probability of 92.5%, driven primarily by a personal credit score of 556.
+Key Signals:
+- The business owner personal credit score of 556 indicates a significant historical risk.
+- The debt-to-income ratio is 36.0%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00106,Healthcare,366059.46,717,0.182,0.845,Decline,"Risk Summary: This application is declined due to a high default risk probability of 84.5%, driven primarily by a personal credit score of 717.
+Key Signals:
+- The debt-to-income ratio is 18.2%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $366,059.46 is substantial for a business in the Healthcare sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00107,Manufacturing,427416.86,771,0.276,0.825,Decline,"Risk Summary: This application is declined due to a high default risk probability of 82.5%, driven primarily by a personal credit score of 771.
+Key Signals:
+- The debt-to-income ratio is 27.6%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $427,416.86 is substantial for a business in the Manufacturing sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00109,Construction,207685.43,520,0.554,0.96,Decline,"Risk Summary: This application is declined due to a high default risk probability of 96.0%, driven primarily by a personal credit score of 520.
+Key Signals:
+- The business owner personal credit score of 520 indicates a significant historical risk.
+- The monthly debt obligations consume 55.4% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00119,Construction,376455.67,736,0.545,0.895,Decline,"Risk Summary: This application is declined due to a high default risk probability of 89.5%, driven primarily by a personal credit score of 736.
+Key Signals:
+- The monthly debt obligations consume 54.5% of monthly income, restricting cash flow buffer.
+- The requested borrowing amount of $376,455.67 is substantial for a business in the Construction sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00127,Manufacturing,186790.93,791,0.361,0.84,Decline,"Risk Summary: This application is declined due to a high default risk probability of 84.0%, driven primarily by a personal credit score of 791.
+Key Signals:
+- The debt-to-income ratio is 36.1%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $186,790.93 is substantial for a business in the Manufacturing sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00128,Hospitality,310713.54,540,0.475,0.685,Decline,"Risk Summary: This application is declined due to a high default risk probability of 68.5%, driven primarily by a personal credit score of 540.
+Key Signals:
+- The business owner personal credit score of 540 indicates a significant historical risk.
+- The debt-to-income ratio is 47.5%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00133,Hospitality,339916.38,552,0.516,0.95,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.0%, driven primarily by a personal credit score of 552.
+Key Signals:
+- The business owner personal credit score of 552 indicates a significant historical risk.
+- The monthly debt obligations consume 51.6% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00140,Hospitality,333116.9,706,0.544,0.905,Decline,"Risk Summary: This application is declined due to a high default risk probability of 90.5%, driven primarily by a personal credit score of 706.
+Key Signals:
+- The monthly debt obligations consume 54.4% of monthly income, restricting cash flow buffer.
+- The requested borrowing amount of $333,116.90 is substantial for a business in the Hospitality sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00141,Agriculture,324010.89,588,0.474,0.915,Decline,"Risk Summary: This application is declined due to a high default risk probability of 91.5%, driven primarily by a personal credit score of 588.
+Key Signals:
+- The business owner personal credit score of 588 indicates a significant historical risk.
+- The debt-to-income ratio is 47.4%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00142,Hospitality,248615.98,561,0.563,0.955,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.5%, driven primarily by a personal credit score of 561.
+Key Signals:
+- The business owner personal credit score of 561 indicates a significant historical risk.
+- The monthly debt obligations consume 56.3% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00144,Manufacturing,137702.0,596,0.301,0.45,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 45.0%, driven by early-stage business volatility.
+Key Signals:
+- The business owner personal credit score of 596 indicates a significant historical risk.
+- The debt-to-income ratio is 30.1%, representing a moderate debt leverage profile.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00147,Retail,30976.14,704,0.313,0.885,Decline,"Risk Summary: This application is declined due to a high default risk probability of 88.5%, driven primarily by a personal credit score of 704.
+Key Signals:
+- The debt-to-income ratio is 31.3%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $30,976.14 is substantial for a business in the Retail sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00153,Retail,98218.39,529,0.583,0.73,Decline,"Risk Summary: This application is declined due to a high default risk probability of 73.0%, driven primarily by a personal credit score of 529.
+Key Signals:
+- The business owner personal credit score of 529 indicates a significant historical risk.
+- The monthly debt obligations consume 58.3% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00156,Healthcare,345340.24,610,0.362,0.875,Decline,"Risk Summary: This application is declined due to a high default risk probability of 87.5%, driven primarily by a personal credit score of 610.
+Key Signals:
+- The owner personal credit score of 610 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 36.2%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00158,Construction,469826.6,715,0.293,0.955,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.5%, driven primarily by a personal credit score of 715.
+Key Signals:
+- The debt-to-income ratio is 29.3%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 2 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00164,Healthcare,138915.08,539,0.498,0.96,Decline,"Risk Summary: This application is declined due to a high default risk probability of 96.0%, driven primarily by a personal credit score of 539.
+Key Signals:
+- The business owner personal credit score of 539 indicates a significant historical risk.
+- The debt-to-income ratio is 49.8%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00166,Healthcare,311443.09,520,0.637,0.935,Decline,"Risk Summary: This application is declined due to a high default risk probability of 93.5%, driven primarily by a personal credit score of 520.
+Key Signals:
+- The business owner personal credit score of 520 indicates a significant historical risk.
+- The monthly debt obligations consume 63.7% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00167,Hospitality,208670.97,555,0.606,0.93,Decline,"Risk Summary: This application is declined due to a high default risk probability of 93.0%, driven primarily by a personal credit score of 555.
+Key Signals:
+- The business owner personal credit score of 555 indicates a significant historical risk.
+- The monthly debt obligations consume 60.6% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00168,Agriculture,180566.67,619,0.35,0.88,Decline,"Risk Summary: This application is declined due to a high default risk probability of 88.0%, driven primarily by a personal credit score of 619.
+Key Signals:
+- The owner personal credit score of 619 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 35.0%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00169,Hospitality,45469.13,579,0.542,0.925,Decline,"Risk Summary: This application is declined due to a high default risk probability of 92.5%, driven primarily by a personal credit score of 579.
+Key Signals:
+- The business owner personal credit score of 579 indicates a significant historical risk.
+- The monthly debt obligations consume 54.2% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00172,Construction,150771.9,695,0.142,0.5,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 50.0%, driven by early-stage business volatility.
+Key Signals:
+- The debt-to-income ratio is 14.2%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 1 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00174,Agriculture,184453.41,560,0.472,0.945,Decline,"Risk Summary: This application is declined due to a high default risk probability of 94.5%, driven primarily by a personal credit score of 560.
+Key Signals:
+- The business owner personal credit score of 560 indicates a significant historical risk.
+- The debt-to-income ratio is 47.2%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00181,Hospitality,447702.5,681,0.532,0.575,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 57.5%, driven by early-stage business volatility.
+Key Signals:
+- The monthly debt obligations consume 53.2% of monthly income, restricting cash flow buffer.
+- The requested borrowing amount of $447,702.50 is substantial for a business in the Hospitality sector.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00187,Hospitality,21319.54,560,0.216,0.885,Decline,"Risk Summary: This application is declined due to a high default risk probability of 88.5%, driven primarily by a personal credit score of 560.
+Key Signals:
+- The business owner personal credit score of 560 indicates a significant historical risk.
+- The debt-to-income ratio is 21.6%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00190,Technology,485075.71,753,0.447,0.44,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 44.0%, driven by early-stage business volatility.
+Key Signals:
+- The debt-to-income ratio is 44.7%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $485,075.71 is substantial for a business in the Technology sector.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00192,Retail,425493.78,793,0.105,0.955,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.5%, driven primarily by a personal credit score of 793.
+Key Signals:
+- The debt-to-income ratio is 10.5%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 1 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00196,Construction,143345.72,684,0.111,0.825,Decline,"Risk Summary: This application is declined due to a high default risk probability of 82.5%, driven primarily by a personal credit score of 684.
+Key Signals:
+- The debt-to-income ratio is 11.1%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $143,345.72 is substantial for a business in the Construction sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00201,Healthcare,322874.81,546,0.575,0.955,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.5%, driven primarily by a personal credit score of 546.
+Key Signals:
+- The business owner personal credit score of 546 indicates a significant historical risk.
+- The monthly debt obligations consume 57.5% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00210,Retail,97533.01,768,0.205,0.42,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 42.0%, driven by early-stage business volatility.
+Key Signals:
+- The debt-to-income ratio is 20.5%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $97,533.01 is substantial for a business in the Retail sector.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00213,Agriculture,29920.04,559,0.62,0.95,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.0%, driven primarily by a personal credit score of 559.
+Key Signals:
+- The business owner personal credit score of 559 indicates a significant historical risk.
+- The monthly debt obligations consume 62.0% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00218,Construction,301923.79,674,0.104,0.68,Decline,"Risk Summary: This application is declined due to a high default risk probability of 68.0%, driven primarily by a personal credit score of 674.
+Key Signals:
+- The owner personal credit score of 674 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 10.4%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00219,Retail,347962.4,781,0.406,0.905,Decline,"Risk Summary: This application is declined due to a high default risk probability of 90.5%, driven primarily by a personal credit score of 781.
+Key Signals:
+- The debt-to-income ratio is 40.6%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $347,962.40 is substantial for a business in the Retail sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00232,Technology,312802.74,524,0.137,0.915,Decline,"Risk Summary: This application is declined due to a high default risk probability of 91.5%, driven primarily by a personal credit score of 524.
+Key Signals:
+- The business owner personal credit score of 524 indicates a significant historical risk.
+- The debt-to-income ratio is 13.7%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00245,Construction,470178.18,788,0.453,0.885,Decline,"Risk Summary: This application is declined due to a high default risk probability of 88.5%, driven primarily by a personal credit score of 788.
+Key Signals:
+- The debt-to-income ratio is 45.3%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $470,178.18 is substantial for a business in the Construction sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00246,Agriculture,497959.82,540,0.407,0.555,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 55.5%, driven by early-stage business volatility.
+Key Signals:
+- The business owner personal credit score of 540 indicates a significant historical risk.
+- The debt-to-income ratio is 40.7%, representing a moderate debt leverage profile.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00247,Hospitality,415534.29,670,0.437,0.465,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 46.5%, driven by early-stage business volatility.
+Key Signals:
+- The owner personal credit score of 670 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 43.7%, representing a moderate debt leverage profile.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00249,Hospitality,448939.5,685,0.48,0.89,Decline,"Risk Summary: This application is declined due to a high default risk probability of 89.0%, driven primarily by a personal credit score of 685.
+Key Signals:
+- The debt-to-income ratio is 48.0%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $448,939.50 is substantial for a business in the Hospitality sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00251,Agriculture,287090.87,594,0.198,0.955,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.5%, driven primarily by a personal credit score of 594.
+Key Signals:
+- The business owner personal credit score of 594 indicates a significant historical risk.
+- The debt-to-income ratio is 19.8%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00252,Technology,228666.53,587,0.628,0.945,Decline,"Risk Summary: This application is declined due to a high default risk probability of 94.5%, driven primarily by a personal credit score of 587.
+Key Signals:
+- The business owner personal credit score of 587 indicates a significant historical risk.
+- The monthly debt obligations consume 62.8% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00255,Manufacturing,293265.43,564,0.127,0.955,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.5%, driven primarily by a personal credit score of 564.
+Key Signals:
+- The business owner personal credit score of 564 indicates a significant historical risk.
+- The debt-to-income ratio is 12.7%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00261,Retail,400398.95,732,0.328,0.935,Decline,"Risk Summary: This application is declined due to a high default risk probability of 93.5%, driven primarily by a personal credit score of 732.
+Key Signals:
+- The debt-to-income ratio is 32.8%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 1 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00263,Retail,204064.17,534,0.558,0.93,Decline,"Risk Summary: This application is declined due to a high default risk probability of 93.0%, driven primarily by a personal credit score of 534.
+Key Signals:
+- The business owner personal credit score of 534 indicates a significant historical risk.
+- The monthly debt obligations consume 55.8% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00265,Construction,156678.44,529,0.215,0.875,Decline,"Risk Summary: This application is declined due to a high default risk probability of 87.5%, driven primarily by a personal credit score of 529.
+Key Signals:
+- The business owner personal credit score of 529 indicates a significant historical risk.
+- The debt-to-income ratio is 21.5%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00267,Construction,52530.91,674,0.219,0.895,Decline,"Risk Summary: This application is declined due to a high default risk probability of 89.5%, driven primarily by a personal credit score of 674.
+Key Signals:
+- The owner personal credit score of 674 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 21.9%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00268,Agriculture,227449.31,776,0.185,0.935,Decline,"Risk Summary: This application is declined due to a high default risk probability of 93.5%, driven primarily by a personal credit score of 776.
+Key Signals:
+- The debt-to-income ratio is 18.5%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 2 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00280,Healthcare,350125.25,559,0.507,0.94,Decline,"Risk Summary: This application is declined due to a high default risk probability of 94.0%, driven primarily by a personal credit score of 559.
+Key Signals:
+- The business owner personal credit score of 559 indicates a significant historical risk.
+- The monthly debt obligations consume 50.7% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00282,Technology,40126.29,520,0.516,0.945,Decline,"Risk Summary: This application is declined due to a high default risk probability of 94.5%, driven primarily by a personal credit score of 520.
+Key Signals:
+- The business owner personal credit score of 520 indicates a significant historical risk.
+- The monthly debt obligations consume 51.6% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00284,Retail,493346.61,670,0.134,0.845,Decline,"Risk Summary: This application is declined due to a high default risk probability of 84.5%, driven primarily by a personal credit score of 670.
+Key Signals:
+- The owner personal credit score of 670 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 13.4%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00290,Healthcare,65450.54,560,0.178,0.425,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 42.5%, driven by early-stage business volatility.
+Key Signals:
+- The business owner personal credit score of 560 indicates a significant historical risk.
+- The debt-to-income ratio is 17.8%, representing a moderate debt leverage profile.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00291,Healthcare,130163.34,796,0.539,0.895,Decline,"Risk Summary: This application is declined due to a high default risk probability of 89.5%, driven primarily by a personal credit score of 796.
+Key Signals:
+- The monthly debt obligations consume 53.9% of monthly income, restricting cash flow buffer.
+- The requested borrowing amount of $130,163.34 is substantial for a business in the Healthcare sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00294,Agriculture,150539.67,559,0.568,0.95,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.0%, driven primarily by a personal credit score of 559.
+Key Signals:
+- The business owner personal credit score of 559 indicates a significant historical risk.
+- The monthly debt obligations consume 56.8% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00295,Healthcare,135908.3,597,0.463,0.915,Decline,"Risk Summary: This application is declined due to a high default risk probability of 91.5%, driven primarily by a personal credit score of 597.
+Key Signals:
+- The business owner personal credit score of 597 indicates a significant historical risk.
+- The debt-to-income ratio is 46.3%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00303,Healthcare,301127.91,582,0.489,0.59,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 59.0%, driven by early-stage business volatility.
+Key Signals:
+- The business owner personal credit score of 582 indicates a significant historical risk.
+- The debt-to-income ratio is 48.9%, representing a moderate debt leverage profile.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00307,Hospitality,386666.59,574,0.602,0.895,Decline,"Risk Summary: This application is declined due to a high default risk probability of 89.5%, driven primarily by a personal credit score of 574.
+Key Signals:
+- The business owner personal credit score of 574 indicates a significant historical risk.
+- The monthly debt obligations consume 60.2% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00308,Retail,132792.21,774,0.182,0.445,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 44.5%, driven by early-stage business volatility.
+Key Signals:
+- The debt-to-income ratio is 18.2%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 2 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00310,Hospitality,392116.64,703,0.283,0.935,Decline,"Risk Summary: This application is declined due to a high default risk probability of 93.5%, driven primarily by a personal credit score of 703.
+Key Signals:
+- The debt-to-income ratio is 28.3%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 1 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00312,Hospitality,350982.32,703,0.368,0.96,Decline,"Risk Summary: This application is declined due to a high default risk probability of 96.0%, driven primarily by a personal credit score of 703.
+Key Signals:
+- The debt-to-income ratio is 36.8%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 2 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00313,Retail,498227.94,552,0.536,0.97,Decline,"Risk Summary: This application is declined due to a high default risk probability of 97.0%, driven primarily by a personal credit score of 552.
+Key Signals:
+- The business owner personal credit score of 552 indicates a significant historical risk.
+- The monthly debt obligations consume 53.6% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00314,Agriculture,497958.48,692,0.533,0.915,Decline,"Risk Summary: This application is declined due to a high default risk probability of 91.5%, driven primarily by a personal credit score of 692.
+Key Signals:
+- The monthly debt obligations consume 53.3% of monthly income, restricting cash flow buffer.
+- The requested borrowing amount of $497,958.48 is substantial for a business in the Agriculture sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00316,Hospitality,32442.83,545,0.598,0.92,Decline,"Risk Summary: This application is declined due to a high default risk probability of 92.0%, driven primarily by a personal credit score of 545.
+Key Signals:
+- The business owner personal credit score of 545 indicates a significant historical risk.
+- The monthly debt obligations consume 59.8% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00323,Healthcare,432738.22,757,0.524,0.855,Decline,"Risk Summary: This application is declined due to a high default risk probability of 85.5%, driven primarily by a personal credit score of 757.
+Key Signals:
+- The monthly debt obligations consume 52.4% of monthly income, restricting cash flow buffer.
+- The requested borrowing amount of $432,738.22 is substantial for a business in the Healthcare sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00325,Manufacturing,312241.48,546,0.609,0.935,Decline,"Risk Summary: This application is declined due to a high default risk probability of 93.5%, driven primarily by a personal credit score of 546.
+Key Signals:
+- The business owner personal credit score of 546 indicates a significant historical risk.
+- The monthly debt obligations consume 60.9% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00326,Hospitality,448588.8,686,0.33,0.95,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.0%, driven primarily by a personal credit score of 686.
+Key Signals:
+- The debt-to-income ratio is 33.0%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 1 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00328,Hospitality,308622.44,589,0.352,0.975,Decline,"Risk Summary: This application is declined due to a high default risk probability of 97.5%, driven primarily by a personal credit score of 589.
+Key Signals:
+- The business owner personal credit score of 589 indicates a significant historical risk.
+- The debt-to-income ratio is 35.2%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00329,Manufacturing,349183.16,576,0.568,0.93,Decline,"Risk Summary: This application is declined due to a high default risk probability of 93.0%, driven primarily by a personal credit score of 576.
+Key Signals:
+- The business owner personal credit score of 576 indicates a significant historical risk.
+- The monthly debt obligations consume 56.8% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00330,Agriculture,154629.14,607,0.418,0.82,Decline,"Risk Summary: This application is declined due to a high default risk probability of 82.0%, driven primarily by a personal credit score of 607.
+Key Signals:
+- The owner personal credit score of 607 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 41.8%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00335,Hospitality,438357.53,709,0.445,0.96,Decline,"Risk Summary: This application is declined due to a high default risk probability of 96.0%, driven primarily by a personal credit score of 709.
+Key Signals:
+- The debt-to-income ratio is 44.5%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 1 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00337,Construction,473207.89,576,0.311,0.895,Decline,"Risk Summary: This application is declined due to a high default risk probability of 89.5%, driven primarily by a personal credit score of 576.
+Key Signals:
+- The business owner personal credit score of 576 indicates a significant historical risk.
+- The debt-to-income ratio is 31.1%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00339,Healthcare,112799.05,656,0.377,0.86,Decline,"Risk Summary: This application is declined due to a high default risk probability of 86.0%, driven primarily by a personal credit score of 656.
+Key Signals:
+- The owner personal credit score of 656 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 37.7%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00342,Retail,351570.23,624,0.386,0.45,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 45.0%, driven by early-stage business volatility.
+Key Signals:
+- The owner personal credit score of 624 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 38.6%, representing a moderate debt leverage profile.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00346,Manufacturing,358787.96,609,0.562,0.435,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 43.5%, driven by early-stage business volatility.
+Key Signals:
+- The owner personal credit score of 609 is moderate and suggests some historical credit strain.
+- The monthly debt obligations consume 56.2% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00347,Technology,137599.53,537,0.466,0.955,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.5%, driven primarily by a personal credit score of 537.
+Key Signals:
+- The business owner personal credit score of 537 indicates a significant historical risk.
+- The debt-to-income ratio is 46.6%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00349,Retail,488044.51,671,0.361,0.57,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 57.0%, driven by early-stage business volatility.
+Key Signals:
+- The owner personal credit score of 671 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 36.1%, representing a moderate debt leverage profile.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00353,Construction,360822.25,710,0.107,0.94,Decline,"Risk Summary: This application is declined due to a high default risk probability of 94.0%, driven primarily by a personal credit score of 710.
+Key Signals:
+- The debt-to-income ratio is 10.7%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 2 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00355,Construction,419400.65,626,0.267,0.885,Decline,"Risk Summary: This application is declined due to a high default risk probability of 88.5%, driven primarily by a personal credit score of 626.
+Key Signals:
+- The owner personal credit score of 626 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 26.7%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00357,Technology,413171.62,675,0.372,0.89,Decline,"Risk Summary: This application is declined due to a high default risk probability of 89.0%, driven primarily by a personal credit score of 675.
+Key Signals:
+- The owner personal credit score of 675 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 37.2%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00358,Manufacturing,323872.05,667,0.329,0.955,Decline,"Risk Summary: This application is declined due to a high default risk probability of 95.5%, driven primarily by a personal credit score of 667.
+Key Signals:
+- The owner personal credit score of 667 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 32.9%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00359,Retail,497223.15,705,0.42,0.96,Decline,"Risk Summary: This application is declined due to a high default risk probability of 96.0%, driven primarily by a personal credit score of 705.
+Key Signals:
+- The debt-to-income ratio is 42.0%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 1 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00360,Construction,350180.1,528,0.565,0.765,Decline,"Risk Summary: This application is declined due to a high default risk probability of 76.5%, driven primarily by a personal credit score of 528.
+Key Signals:
+- The business owner personal credit score of 528 indicates a significant historical risk.
+- The monthly debt obligations consume 56.5% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00361,Manufacturing,349708.69,659,0.299,0.65,Decline,"Risk Summary: This application is declined due to a high default risk probability of 65.0%, driven primarily by a personal credit score of 659.
+Key Signals:
+- The owner personal credit score of 659 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 29.9%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00368,Retail,381093.68,536,0.536,0.77,Decline,"Risk Summary: This application is declined due to a high default risk probability of 77.0%, driven primarily by a personal credit score of 536.
+Key Signals:
+- The business owner personal credit score of 536 indicates a significant historical risk.
+- The monthly debt obligations consume 53.6% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00369,Hospitality,31207.93,569,0.53,0.615,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 61.5%, driven by early-stage business volatility.
+Key Signals:
+- The business owner personal credit score of 569 indicates a significant historical risk.
+- The monthly debt obligations consume 53.0% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00379,Technology,62937.97,638,0.446,0.865,Decline,"Risk Summary: This application is declined due to a high default risk probability of 86.5%, driven primarily by a personal credit score of 638.
+Key Signals:
+- The owner personal credit score of 638 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 44.6%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00380,Agriculture,23106.96,687,0.184,0.51,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 51.0%, driven by early-stage business volatility.
+Key Signals:
+- The debt-to-income ratio is 18.4%, representing a moderate debt leverage profile.
+- The business is in an early growth stage with only 2 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00383,Retail,431576.74,604,0.37,0.93,Decline,"Risk Summary: This application is declined due to a high default risk probability of 93.0%, driven primarily by a personal credit score of 604.
+Key Signals:
+- The owner personal credit score of 604 is moderate and suggests some historical credit strain.
+- The debt-to-income ratio is 37.0%, representing a moderate debt leverage profile.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00385,Retail,299612.11,700,0.522,0.865,Decline,"Risk Summary: This application is declined due to a high default risk probability of 86.5%, driven primarily by a personal credit score of 700.
+Key Signals:
+- The monthly debt obligations consume 52.2% of monthly income, restricting cash flow buffer.
+- The requested borrowing amount of $299,612.11 is substantial for a business in the Retail sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00387,Technology,131330.83,553,0.578,0.645,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 64.5%, driven by early-stage business volatility.
+Key Signals:
+- The business owner personal credit score of 553 indicates a significant historical risk.
+- The monthly debt obligations consume 57.8% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00388,Retail,235845.6,735,0.247,0.88,Decline,"Risk Summary: This application is declined due to a high default risk probability of 88.0%, driven primarily by a personal credit score of 735.
+Key Signals:
+- The debt-to-income ratio is 24.7%, representing a moderate debt leverage profile.
+- The requested borrowing amount of $235,845.60 is substantial for a business in the Retail sector.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
+L00398,Retail,146108.28,541,0.63,0.63,Review,"Risk Summary: This application is flagged for manual review due to a moderate default risk of 63.0%, driven by early-stage business volatility.
+Key Signals:
+- The business owner personal credit score of 541 indicates a significant historical risk.
+- The monthly debt obligations consume 63.0% of monthly income, restricting cash flow buffer.
+Analyst Action: We recommend requesting a revenue verification letter from the business accountant and reviewing 3 months of bank statements."
+L00399,Agriculture,304783.87,728,0.593,0.925,Decline,"Risk Summary: This application is declined due to a high default risk probability of 92.5%, driven primarily by a personal credit score of 728.
+Key Signals:
+- The monthly debt obligations consume 59.3% of monthly income, restricting cash flow buffer.
+- The business is in an early growth stage with only 2 years of operating history, indicating higher cash volatility.
+Analyst Action: We recommend declining the application at this time or requesting 3 months of bank statements to verify short-term cash flow if re-evaluated."
