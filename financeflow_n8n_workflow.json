@@ -23,7 +23,7 @@
     },
     {
       "parameters": {
-        "url": "https://raw.githubusercontent.com/vizzdd/FDE/main/Assignment%202%20FinanceFlow/financeflow_raw.csv",
+        "url": "https://raw.githubusercontent.com/vizz1234/finance-flow-assignment/main/financeflow_raw.csv",
         "responseFormat": "text",
         "options": {}
       },
